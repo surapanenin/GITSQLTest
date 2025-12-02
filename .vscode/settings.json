@@ -1,0 +1,23 @@
+{
+    "sqltools.connections": [
+        {
+            "connectionTimeout": 15,
+            "mssqlOptions": {
+                "appName": "SQLTools",
+                "useUTC": true,
+                "encrypt": true,
+                "trustServerCertificate": true
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "bblwaconfdb.koerbercloud.com",
+            "port": 1433,
+            "driver": "MSSQL",
+            "name": "Test",
+            "group": "Test",
+            "database": "AAD",
+            "username": "Test_Nav",
+            "password": "HJSPASS"
+        }
+    ]
+}

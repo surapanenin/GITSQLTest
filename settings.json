@@ -1,0 +1,13 @@
+{
+    "mssql.connections": [
+      {
+        "server": "bblwaconfdb.koerbercloud.com",
+        "authenticationType": "SqlLogin",
+        "database": "AAD",
+        "user": "Test_Nav",
+        "password": "HJSPASS",
+        "savePassword": true
+      }
+    ]
+  }
+  
